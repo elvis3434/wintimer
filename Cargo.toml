@@ -3,6 +3,7 @@ name = "wintimer"
 version = "0.1.0"
 edition = "2024"
 description = "Windows 桌面計時器：顯示從起始時間已經過、以及到截止時間還剩的年月日時分"
+license = "MIT"
 
 [dependencies]
 chrono = { version = "0.4.46", default-features = false, features = ["clock", "std", "serde"] }

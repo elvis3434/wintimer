@@ -14,6 +14,14 @@ Windows 桌面計時器，用 Rust 撰寫。小工具上有兩列：
 
 小工具寬度平常是 260，內容放不下時（例如「已超過」加上兩位數年數）會自動加寬，而且不會超出螢幕。
 
+## 下載
+
+到 [Releases 頁面](https://github.com/elvis3434/wintimer/releases/latest)下載最新版的 exe，下載後直接執行，不需要安裝。
+
+- 目前版本：[WinTimer-v0.1.0-x64.exe](https://github.com/elvis3434/wintimer/releases/download/v0.1.0/WinTimer-v0.1.0-x64.exe)（v0.1.0）
+- 系統需求：Windows 10 或 11（64 位元）；圓角外觀需要 Windows 11
+- 程式沒有數位簽章，第一次執行時 Windows SmartScreen 可能跳出警告，按「其他資訊」→「仍要執行」即可
+
 ## 使用方式
 
 - **移動位置**：按住小工具拖曳，位置會記住。
